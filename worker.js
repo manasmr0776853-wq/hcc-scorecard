@@ -86,7 +86,7 @@ const RECORD_TYPES = [
   "hat_tricks",
   "biggest_chase",
   "best_defense",
-  "most_centuries",
+  "most_30s",
   "most_half_centuries",
   "most_wickets_in_match"
 ];
